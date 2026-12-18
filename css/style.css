@@ -41,3 +41,29 @@ main {
   margin: 0 auto;
   padding: 1rem;
 }
+
+/* Login e sessão */
+#form-login {
+  display: grid;
+  gap: 0.5rem;
+  max-width: 320px;
+}
+
+input,
+button {
+  padding: 0.5rem 0.75rem;
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.erro {
+  margin: 0;
+  color: #b91c1c;
+}
+
+#nome-utilizador {
+  margin-right: 0.5rem;
+}

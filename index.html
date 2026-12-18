@@ -12,9 +12,20 @@
   </header>
   <main>
     <h2>Entrar</h2>
-    <!-- US01: formulário de login -->
+    <form id="form-login" novalidate>
+      <label for="utilizador">Utilizador</label>
+      <input type="text" id="utilizador" autocomplete="off" autocapitalize="none">
+
+      <label for="senha">Palavra-passe</label>
+      <input type="password" id="senha" autocomplete="off">
+
+      <p id="erro-login" class="erro" role="alert"></p>
+
+      <button type="submit">Entrar</button>
+    </form>
   </main>
   <script src="js/dados.js"></script>
+  <script src="js/sessao.js"></script>
   <script src="js/login.js"></script>
 </body>
 </html>
