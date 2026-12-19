@@ -8,7 +8,7 @@
 </head>
 <body>
   <header>
-    <h1>IPCA Salas</h1>
+    <h1>UPCA Salas</h1>
     <nav>
       <a href="salas.html">Salas</a>
       <a href="minhas-reservas.html">As minhas reservas</a>
@@ -17,7 +17,24 @@
   <main>
     <h2>Salas</h2>
     <section id="disponibilidade">
-      <!-- US03, US04 e US05: escolher data e horário, e reservar -->
+      <h3>Reservar uma sala</h3>
+      <form id="form-reserva" novalidate>
+        <label for="sala">Sala</label>
+        <select id="sala"></select>
+
+        <label for="data">Data</label>
+        <input type="date" id="data">
+
+        <label for="inicio">Hora de início</label>
+        <input type="time" id="inicio">
+
+        <label for="fim">Hora de fim</label>
+        <input type="time" id="fim">
+
+        <p id="mensagem-reserva" role="status"></p>
+
+        <button type="submit">Reservar</button>
+      </form>
     </section>
     <section id="lista-salas">
       <!-- US02: lista de salas -->
