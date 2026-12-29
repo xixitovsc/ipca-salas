@@ -67,3 +67,25 @@ button {
 #nome-utilizador {
   margin-right: 0.5rem;
 }
+
+/* Lista de salas */
+.salas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sala {
+  padding: 1rem;
+  border: 1px solid #d0d7de;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.sala h3,
+.sala p {
+  margin: 0;
+}
