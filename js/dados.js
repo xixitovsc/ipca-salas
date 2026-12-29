@@ -1,10 +1,10 @@
 // Dados e funções partilhados por todas as páginas.
 // Combinar com o grupo antes de alterar este ficheiro.
 
-// Utilizadores fictícios, só para teste.
+// Utilizadores e palavras-passe fictícios, só para teste.
 const UTILIZADORES = [
-  { id: "ana", nome: "Ana Teste" },
-  { id: "rui", nome: "Rui Teste" }
+  { id: "ana", nome: "Ana Teste", senha: "teste123" },
+  { id: "rui", nome: "Rui Teste", senha: "teste123" }
 ];
 
 // Salas de exemplo.
