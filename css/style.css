@@ -67,3 +67,24 @@ button {
 #nome-utilizador {
   margin-right: 0.5rem;
 }
+
+/* Formulário de reserva (US04) */
+#form-reserva {
+  display: grid;
+  gap: 0.5rem;
+  max-width: 320px;
+  margin-bottom: 2rem;
+}
+
+#form-reserva select {
+  padding: 0.5rem 0.75rem;
+  font: inherit;
+}
+
+#mensagem-reserva {
+  margin: 0;
+}
+
+.sucesso {
+  color: #15803d;
+}
